@@ -3,7 +3,7 @@
 **Junior full-stack engineer: TypeScript, React Native and Python, building AI features (RAG, embeddings, pgvector).**
 Computer Engineering student at Ostim Technical University, Ankara · graduating January 2027.
 
-🌍 **Open to remote junior roles and internships · Ankara, Türkiye (UTC+3)**
+🌍 **Open to junior roles and internships: on-site in Ankara or Istanbul, or remote · UTC+3**
 
 ## Projects
 
